@@ -8,7 +8,7 @@ x-app-env: &app-env
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_USER: lre
       POSTGRES_PASSWORD: lre # local development only
